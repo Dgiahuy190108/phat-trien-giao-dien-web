@@ -1,30 +1,46 @@
-/* Tiệm In Mực Tím - kiểu của trang */
-
 body {
-  background-color: #faf7fc;
-  color: #2a2433;
-  font-family: 'Source Sans 3', Arial, sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.6;
+  font-family: 'Exo 2', Arial, sans-serif;
+  line-height: 1.5;
+  color: #22303a;
+  background-color: #f3f7f8;
 }
-.site-name {
-  font-family: Montserrat, Arial, sans-serif;
-  font-size: 20px;
+
+.cover {
+  height: 100vh;
+  background-color: #0d4a5c;
+  color: #ffffff;
+}
+
+.cover h1 {
+  font-size: 2.5rem;
+}
+
+.cover-date {
   font-weight: 700;
-  color: #4b2a75;
+  color: #ffd27a;
+  width:100%;
 }
-nav a {
-  color: #4b2a75;
-  text-decoration: none;
-  font-weight: 700;
+
+.lead {
+  width: 75%;
+  font-size: 1.125rem;
 }
+
 h2 {
-  font-family: Montserrat, Arial, sans-serif;
-  font-size: 24px;
-  color: #4b2a75;
+  color: #0d4a5c;
 }
+
+table {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+th {
+  text-align: left;
+  color: #0d4a5c;
+}
+
 footer {
-  color: #5d5666;
-  font-size: 14px;
+  font-size: 0.875rem;
+  color: #4e5d66;
 }
