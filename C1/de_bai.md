@@ -1,10 +1,10 @@
-## C1. Ô tra phòng học của lớp
+## C1. Cỡ chữ theo cài đặt cho trang tiệm kính mắt
 
 - Mức: Cơ bản (bắt buộc khi được giao)
 - Mức AI: AI-0
-- Kiến thức: biểu mẫu, địa chỉ nhận, phương thức gửi, nhãn, tên trường (Lesson 01)
+- Kiến thức: đơn vị tuyệt đối `px`, đơn vị tương đối `rem`, đổi px của bản thiết kế sang rem (Lesson 01)
 
-**Bối cảnh.** Sáng nào nhóm chat lớp CNTT2 cũng có người hỏi "hôm nay phòng B2-105 học môn gì". Bạn Hòa làm trang "Tra phòng học": gõ mã phòng, bấm Tra là ra lịch dùng phòng. Lớp trưởng muốn tra xong thì chép được địa chỉ kết quả gửi vào nhóm, bạn khác bấm vào là thấy ngay.
+**Bối cảnh.** Tiệm kính Tròng Trong bán kính đọc sách, khách phần lớn đã ngoài sáu mươi. Nhiều bác đặt Chrome ở Cỡ chữ: Lớn, nhưng trang của tiệm vẫn nhỏ như cũ vì tệp CSS ghi mọi cỡ chữ bằng `px`. Chủ tiệm muốn chữ lớn theo cài đặt của khách, còn ở cỡ Trung bình trang giữ đúng như bản thiết kế.
 
 **Giao diện mẫu.** Trang hoàn thành phải trông như ảnh dưới đây (thanh trên cùng của ảnh là tên tab). Ảnh để đối chiếu; yêu cầu chấm vẫn theo đề.
 
@@ -16,22 +16,22 @@
 
 ![Giao diện mẫu C1, 1280 px](mau/mau_1280.png)
 
-**Yêu cầu.** Thêm phần tra phòng vào chỗ đánh dấu trong tệp:
+**Yêu cầu.**
 
-- Dữ liệu gửi tới địa chỉ nhận `/tra-phong`; địa chỉ kết quả chép và gửi lại được.
-- Một ô chữ có nhãn "Mã phòng": bấm vào chữ "Mã phòng" thì con trỏ vào ô. Máy chủ đọc mã phòng ở tên trường `phong`.
-- Một nút "Tra" để gửi. Giữ nguyên các dòng còn lại.
+- Đổi sáu khai báo `font-size` trong `css/style.css` sang `rem` (px của bản thiết kế chia 16). Không đổi khai báo nào khác, không thêm quy tắc.
+- Không đặt cỡ chữ cho thẻ `html`; chiều cao dòng của thân trang giữ số không đơn vị.
 
 Tệp phát: `C1.zip` (link sẽ gắn trên LMS).
 
-**Đầu vào.** `starter/index.html`.
+**Đầu vào.** `starter/index.html`, `starter/css/style.css`.
 
-**Đầu ra.** Tệp `index.html`. Ví dụ đọc trên thanh địa chỉ:
+**Đầu ra.** Tệp `css/style.css` đã sửa. Đo ở ngăn Computed (kiểu tính toán) với hai mức Cỡ chữ của Chrome (Cài đặt, Giao diện, Cỡ chữ):
 
-| Thao tác | Thanh địa chỉ sau khi bấm Tra |
-|---|---|
-| Mở tệp trực tiếp, gõ `B2-105`, bấm Tra | Địa chỉ kết thúc bằng `/tra-phong?phong=B2-105` |
-
-Mở tệp trực tiếp thì trang báo không tìm thấy tệp: đó là bình thường, vì không có máy chủ. Phần đứng trước `tra-phong` tùy hệ điều hành và nơi bạn lưu tệp (trên Windows thường là `file:///D:`); chỉ cần đoạn từ `tra-phong` trở đi đúng như bảng.
+| Phần tử | Cỡ Trung bình | Cỡ Lớn |
+|---|---|---|
+| Đoạn văn đầu `main` | `font-size: 18px`, `line-height: 27px` | `font-size: 22.5px`, `line-height: 33.75px` |
+| Tiêu đề trang `h1` | `32px` | `40px` |
+| Giá "180.000 đồng" | `20px` | `25px` |
+| Dòng chân trang | `14px` | `17.5px` |
 
 **Tự kiểm.** Trong thư mục `C1`, chạy `python kiem_tra.py`.
