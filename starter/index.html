@@ -1,66 +1,117 @@
 <!DOCTYPE html>
 <html lang="vi">
-    <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Đèn Đom Đóm - Đèn bàn học cho sinh viên</title>
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Quicksand:wght@700&display=swap" rel="stylesheet">
-      <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
-      <header>
-        <p class="site-name">Đèn Đom Đóm</p>
-        <nav>
-          <a href="#san-pham">Sản phẩm</a>
-          <a href="#vi-sao">Vì sao chọn</a>
-          <a href="#lien-he">Liên hệ</a>
-        </nav>
-      </header>
-      <main>
-        <section class="intro">
-          <h1 class="intro-title">Đèn bàn học dịu mắt cho mùa ôn thi</h1>
-          <p class="intro-text">Ánh sáng vàng ấm, không nhấp nháy, gập gọn trên bàn ký túc xá. Giảm 30% hai mẫu bán chạy đến hết tháng 12.</p>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ô Mưa Phùn - Đồ đi mưa cho sinh viên</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&family=Quicksand:wght@700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">Ô Mưa Phùn</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#san-pham">Sản phẩm</a></li>
+          <li><a href="#mua-hang">Mua hàng</a></li>
+          <li><a href="#cua-hang">Cửa hàng</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <div class="shop-tools">
+        <form class="search-form" action="/tim-kiem" method="GET">
+          <label for="tim_kiem" class="visually-hidden">Tìm kiếm sản phẩm</label>
+          <input type="text" id="tim_kiem" name="tu_khoa" placeholder="Ô gấp, áo mưa" required>
+          <button type="submit">Tìm</button>
+        </form>
+        <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
+      </div>
+    </header>
+    <main>
+      <h1>Đồ đi mưa cho sinh viên, giao tới ký túc xá</h1>
+      <p>Đặt trước 16 giờ, nhận trong ngày ở các ký túc xá quanh trường. Miễn phí giao cho đơn từ 150.000 đồng.</p>
+      <section id="san-pham">
+        <h2>Sản phẩm nổi bật</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="images/o-gap-may-xam.png" alt="Ô gấp ba khúc màu xám, tán xòe ra như một đám mây" width="480" height="360">
+            <h3 class="product-name">Ô gấp Mây Xám</h3>
+            <p class="product-desc">Gấp ba khúc, nặng 320 g, vừa ngăn bên của ba lô.</p>
+            <p class="product-price">129.000 đồng</p>
+          </article>
+          <article class="product-card">
+            <img src="images/o-can-dai-la-chuoi.png" alt="Ô cán dài tán xanh lá, cán gỗ cong" width="480" height="360">
+            <h3 class="product-name">Ô cán dài Lá Chuối</h3>
+            <p class="product-desc">Tán rộng 105 cm, che được hai người.</p>
+            <p class="product-price">189.000 đồng</p>
+          </article>
+          <article class="product-card">
+            <img src="images/ao-mua-canh-doi.png" alt="Áo mưa cánh dơi màu vàng có mũ trùm đầu" width="480" height="360">
+            <h3 class="product-name">Áo mưa cánh dơi</h3>
+            <p class="product-desc">Vải dù mỏng, trùm được cả ba lô khi đi xe máy.</p>
+            <p class="product-price">89.000 đồng</p>
+          </article>
+          <article class="product-card">
+            <img src="images/ao-mua-bo.png" alt="Bộ áo mưa và quần mưa rời màu xanh dương" width="480" height="360">
+            <h3 class="product-name">Bộ áo quần mưa</h3>
+            <p class="product-desc">Áo và quần rời, có túi đựng gọn.</p>
+            <p class="product-price">249.000 đồng</p>
+          </article>
+          <article class="product-card">
+            <img src="images/boc-giay.png" alt="Hai chiếc bọc giày cao cổ màu đỏ gạch, đế đen" width="480" height="360">
+            <h3 class="product-name">Bọc giày đi mưa</h3>
+            <p class="product-desc">Đế chống trơn, dùng cho giày cỡ 36 đến 43.</p>
+            <p class="product-price">45.000 đồng</p>
+          </article>
+          <article class="product-card">
+            <img src="images/tui-trum-ba-lo.png" alt="Tấm trùm ba lô màu xanh ngọc có viền chun" width="480" height="360">
+            <h3 class="product-name">Tấm trùm ba lô</h3>
+            <p class="product-desc">Chun co giãn, vừa ba lô từ 15 đến 30 lít.</p>
+            <p class="product-price">59.000 đồng</p>
+          </article>
+          <article class="product-card">
+            <img src="images/o-mini-bo-tui.png" alt="Ô mini màu tím đã gấp gọn trong vỏ" width="480" height="360">
+            <h3 class="product-name">Ô mini bỏ túi</h3>
+            <p class="product-desc">Dài 18 cm khi gấp, có vỏ đựng.</p>
+            <p class="product-price">99.000 đồng</p>
+          </article>
+          <article class="product-card">
+            <img src="images/tui-chong-nuoc-dien-thoai.png" alt="Túi nhựa trong có dây đeo, bên trong là một chiếc điện thoại" width="480" height="360">
+            <h3 class="product-name">Túi chống nước điện thoại</h3>
+            <p class="product-desc">Vẫn bấm được màn hình qua lớp nhựa trong.</p>
+            <p class="product-price">35.000 đồng</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-columns">
+        <section class="footer-col" id="gioi-thieu">
+          <h2>Ô Mưa Phùn</h2>
+          <p>Cửa hàng nhỏ của hai cựu sinh viên, bán đồ đi mưa bền, giá vừa túi tiền.</p>
         </section>
-        <section id="san-pham">
-          <h2>Sản phẩm</h2>
-          <article class="product-card">
-            <img src="images/den-kep-k1.png" alt="Đèn kẹp bàn màu xanh đêm, cổ gập, chiếu vùng sáng vàng xuống mặt bàn" width="280" height="175">
-            <h3 class="product-name">Đèn kẹp bàn Đom Đóm K1</h3>
-            <p class="product-desc">Kẹp vào mép bàn, cổ gập 360 độ, ba mức sáng.</p>
-            <p class="price-old">Giá gốc: 300.000 đồng</p>
-            <p class="price">Giá giảm: 210.000 đồng</p>
-          </article>
-          <article class="product-card">
-            <img src="images/den-gap-g2.png" alt="Đèn gập màu xám có đế dẹt, đang mở cổ chiếu sáng" width="280" height="175">
-            <h3 class="product-name">Đèn gập Đom Đóm G2</h3>
-            <p class="product-desc">Gập gọn bằng quyển vở, pin sạc dùng 6 giờ.</p>
-            <p class="price-old">Giá gốc: 450.000 đồng</p>
-            <p class="price">Giá giảm: 315.000 đồng</p>
-          </article>
-          <article class="product-card">
-            <img src="images/den-ke-s3.png" alt="Đèn thanh gắn dưới kệ sách, chiếu sáng rộng cả mặt bàn" width="280" height="175">
-            <h3 class="product-name">Đèn kệ sách Đom Đóm S3</h3>
-            <p class="product-desc">Gắn dưới kệ, chiếu sáng cả mặt bàn dài 1,2 mét.</p>
-            <p class="price">Giá: 390.000 đồng</p>
-          </article>
-        </section>
-        <section id="vi-sao">
-          <h2>Vì sao sinh viên chọn Đom Đóm</h2>
-          <ul class="reason-list">
-            <li>Ánh sáng 4000K, đọc lâu không mỏi mắt.</li>
-            <li>Bảo hành 12 tháng, đổi máy mới trong 7 ngày đầu.</li>
-            <li>Giao miễn phí tới ký túc xá trong bán kính 3 km.</li>
+        <section class="footer-col" id="mua-hang">
+          <h2>Mua hàng</h2>
+          <ul>
+            <li><a href="https://example.com/cach-dat-hang">Cách đặt hàng</a></li>
+            <li><a href="https://example.com/doi-tra">Đổi trả trong 7 ngày</a></li>
+            <li><a href="https://example.com/phi-giao-hang">Phí giao hàng</a></li>
           </ul>
         </section>
-        <section id="lien-he">
-          <h2>Liên hệ</h2>
-          <p>Số 8 ngõ Đèn Lồng, đối diện cổng ký túc xá khu B. Điện thoại 0987 654 321. Mở cửa từ 9 giờ đến 21 giờ.</p>
+        <section class="footer-col" id="cua-hang">
+          <h2>Cửa hàng</h2>
+          <p>Số 8 ngõ Mưa Bay, gần cổng chính của trường.</p>
+          <p>Mở cửa từ 8 giờ đến 21 giờ, cả Chủ nhật.</p>
         </section>
-      </main>
-      <footer>
-        <p>Giá đã gồm thuế. Giá giảm áp dụng đến hết ngày 31 tháng 12.</p>
-      </footer>
+        <section class="footer-col" id="lien-he">
+          <h2>Liên hệ</h2>
+          <p>Điện thoại: 0987 654 321</p>
+          <p><a href="https://example.com/nhan-tin">Nhắn tin cho cửa hàng</a></p>
+        </section>
+      </div>
+      <p class="copyright">Giá đã gồm thuế. Ảnh sản phẩm chỉ để minh họa.</p>
+    </footer>
   </body>
 </html>
